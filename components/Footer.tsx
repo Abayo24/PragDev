@@ -30,6 +30,7 @@ const footerCols: {
       { label: "Our Process", href: "/#process" },
       { label: "Testimonials", href: "/#testimonials" },
       { label: "FAQ", href: "/#faq" },
+      { label: "Privacy Policy", href: "/privacy" },
     ],
   },
   {
