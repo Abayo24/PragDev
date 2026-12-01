@@ -10,7 +10,7 @@ const PRIVACY_UPDATED = "1 December 2026";
 export const metadata: Metadata = {
   title: "Privacy and Data Protection Policy",
   description:
-    "How PragDev Softwares collects, uses and protects personal data, and your rights under Kenya's Data Protection Act, 2019.",
+    "How PragDev Software collects, uses and protects personal data, and your rights under Kenya's Data Protection Act, 2019.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -53,14 +53,14 @@ export default function PrivacyPage() {
       <article className="px-6 pb-24 md:px-10">
         <div className="mx-auto max-w-[820px]">
           <p className="text-[1.05rem] font-light leading-[1.8] text-cream/80">
-            PragDev Softwares Ltd (&ldquo;PragDev&rdquo;, &ldquo;we&rdquo;) builds websites, online shops, business
+            PragDev Software (&ldquo;PragDev&rdquo;, &ldquo;we&rdquo;) builds websites, online shops, business
             software and automation for Kenyan businesses. This policy explains what personal data we hold, why, and
             your rights under Kenya&rsquo;s Data Protection Act, 2019.
           </p>
 
           <Section title="Who we are">
             <p>
-              PragDev Softwares Ltd, {site.city}, {site.country}. Contact for data protection:{" "}
+              PragDev Software, {site.city}, {site.country}. Contact for data protection:{" "}
               <a href={`mailto:${site.email}`} className="text-lime hover:underline">
                 {site.email}
               </a>
