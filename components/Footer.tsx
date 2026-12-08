@@ -118,7 +118,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="flex flex-wrap items-center justify-between gap-3.5 pt-9 border-t border-cream/[0.06] text-[0.78rem] text-cream/60">
-          <p>© {new Date().getFullYear()} PragDev Software Ltd. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} PragDev Software. All rights reserved.</p>
         </div>
       </div>
     </footer>
