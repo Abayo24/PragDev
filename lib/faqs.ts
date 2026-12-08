@@ -7,7 +7,7 @@ export interface Faq {
 
 export const homeFaqs: Faq[] = [
   {
-    question: "What does PragDev Softwares do?",
+    question: "What does PragDev Software do?",
     answer: `${site.summary} We also handle website redesigns, landing pages, technical SEO, accessibility and ongoing maintenance.`,
   },
   {

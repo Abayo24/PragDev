@@ -13,7 +13,7 @@ export const locationPages: ServicePage[] = [
     eyebrow: "Website Design & Development • Nairobi",
     h1: "Your website developer in Nairobi",
     answer:
-      "PragDev Softwares is a website developer in Nairobi, Kenya. We design and build fast, mobile-friendly, SEO-ready websites for startups and growing businesses, and you can reach us directly on WhatsApp to discuss your project.",
+      "PragDev Software is a website developer in Nairobi, Kenya. We design and build fast, mobile-friendly, SEO-ready websites for startups and growing businesses, and you can reach us directly on WhatsApp to discuss your project.",
     whatsappMessage:
       "Hi PragDev! I'm looking for a website developer in Nairobi and I'd like to discuss a project.",
     areaServed: { type: "City", name: "Nairobi" },
@@ -118,7 +118,7 @@ export const locationPages: ServicePage[] = [
     eyebrow: "Website Design & Development • Across Kenya",
     h1: "Website developer in Kenya",
     answer:
-      "PragDev Softwares is a website design and development company in Kenya. We are based in Nairobi and work remotely with businesses across the country, building fast, mobile-friendly websites that are ready for search engines and easy for customers to use.",
+      "PragDev Software is a website design and development company in Kenya. We are based in Nairobi and work remotely with businesses across the country, building fast, mobile-friendly websites that are ready for search engines and easy for customers to use.",
     whatsappMessage:
       "Hi PragDev! I'm looking for a website developer in Kenya and I'd like to discuss a project.",
     areaServed: { type: "Country", name: "Kenya" },
@@ -222,7 +222,7 @@ export const locationPages: ServicePage[] = [
     eyebrow: "Website Design & Development • Across Africa",
     h1: "Website developer for businesses across Africa",
     answer:
-      "PragDev Softwares is a website development company based in Nairobi, Kenya, working remotely with startups and growing businesses in Africa and beyond. We build fast websites and web applications designed for the phones and networks your customers actually use.",
+      "PragDev Software is a website development company based in Nairobi, Kenya, working remotely with startups and growing businesses in Africa and beyond. We build fast websites and web applications designed for the phones and networks your customers actually use.",
     whatsappMessage:
       "Hi PragDev! I'm looking for a website developer in Africa and I'd like to discuss a project.",
     areaServed: { type: "Continent", name: "Africa" },

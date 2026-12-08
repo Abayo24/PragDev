@@ -26,6 +26,7 @@ export default function ServicePageRoute({ params }: Props) {
       .filter((s) => s.slug !== service.slug)
       .map((s) => ({ href: `/services/${s.slug}`, label: s.name })),
     ...locationPages.map((l) => ({ href: `/${l.slug}`, label: l.name })),
+    { href: "/guides", label: "Website and app guides" },
   ];
 
   return (

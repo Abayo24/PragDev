@@ -5,13 +5,13 @@ export const SITE_URL = (
 ).replace(/\/$/, "");
 
 // Bump when page content changes. Used for the sitemap and "Last updated" labels.
-export const CONTENT_UPDATED = "2026-11-03";
+export const CONTENT_UPDATED = "2026-12-08";
 
 export const site = {
-  name: "PragDev Softwares",
+  name: "PragDev Software",
   shortName: "PragDev",
   summary:
-    "PragDev Softwares is a website and app development company based in Nairobi, Kenya, building fast, SEO-ready websites, web applications and mobile apps for startups and growing businesses.",
+    "PragDev Software is a website and app development company based in Nairobi, Kenya, building fast, SEO-ready websites, web applications and mobile apps for startups and growing businesses.",
   email: "pragdev.softwares@gmail.com",
   phone: "+254769622996",
   phoneDisplay: "+254 769 622 996",

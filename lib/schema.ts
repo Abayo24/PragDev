@@ -1,4 +1,5 @@
 import type { Faq } from "./faqs";
+import type { Guide } from "./guides";
 import { servicePages, type ServicePage } from "./services";
 import { SITE_URL, site } from "./site";
 
@@ -12,7 +13,8 @@ export function organizationSchema() {
     "@type": "ProfessionalService",
     "@id": ORG_ID,
     name: site.name,
-    alternateName: site.shortName,
+    // The old name stays here so search engines connect it to the new one
+    alternateName: [site.shortName, "PragDev Softwares"],
     description: site.summary,
     url: SITE_URL,
     logo: `${SITE_URL}${site.logo}`,
@@ -112,5 +114,36 @@ export function breadcrumbSchema(service: ServicePage, path: string) {
         item: `${SITE_URL}${path}`,
       },
     ],
+  };
+}
+
+export function articleSchema(guide: Guide) {
+  const url = `${SITE_URL}/guides/${guide.slug}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: guide.title,
+    description: guide.metaDescription,
+    url,
+    mainEntityOfPage: url,
+    datePublished: guide.published,
+    dateModified: guide.updated,
+    inLanguage: "en-KE",
+    image: `${SITE_URL}/opengraph-image.png`,
+    author: { "@id": ORG_ID },
+    publisher: { "@id": ORG_ID },
+  };
+}
+
+export function guideBreadcrumbSchema(guide?: Guide) {
+  const items = [
+    { name: "Home", item: SITE_URL },
+    { name: "Guides", item: `${SITE_URL}/guides` },
+    ...(guide ? [{ name: guide.title, item: `${SITE_URL}/guides/${guide.slug}` }] : []),
+  ];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, ...it })),
   };
 }

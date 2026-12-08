@@ -30,6 +30,7 @@ const footerCols: {
       { label: "Our Process", href: "/#process" },
       { label: "Testimonials", href: "/#testimonials" },
       { label: "FAQ", href: "/#faq" },
+      { label: "Guides", href: "/guides" },
       { label: "Privacy Policy", href: "/privacy" },
     ],
   },
@@ -62,7 +63,7 @@ export default function Footer() {
             <Link href="/" className="-ml-3.5 mb-3 inline-flex">
               <Image
                 src="/brand/pragdev-horizontal-reversed.svg"
-                alt="PragDev Softwares"
+                alt="PragDev Software"
                 width={176}
                 height={64}
                 unoptimized
@@ -117,7 +118,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="flex flex-wrap items-center justify-between gap-3.5 pt-9 border-t border-cream/[0.06] text-[0.78rem] text-cream/60">
-          <p>© {new Date().getFullYear()} PragDev Softwares Ltd. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} PragDev Software Ltd. All rights reserved.</p>
         </div>
       </div>
     </footer>

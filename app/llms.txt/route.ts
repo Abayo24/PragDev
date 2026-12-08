@@ -1,4 +1,5 @@
 import { homeFaqs } from "@/lib/faqs";
+import { guides } from "@/lib/guides";
 import { locationPages } from "@/lib/locations";
 import { servicePages } from "@/lib/services";
 import { SITE_URL, site } from "@/lib/site";
@@ -19,6 +20,11 @@ export function GET() {
     "## Where we work",
     ...locationPages.map(
       (l) => `- [${l.name}](${SITE_URL}/${l.slug}): ${l.metaDescription}`
+    ),
+    "",
+    "## Guides",
+    ...guides.map(
+      (g) => `- [${g.title}](${SITE_URL}/guides/${g.slug}): ${g.summary}`
     ),
     "",
     "## Frequently asked questions",

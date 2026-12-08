@@ -25,13 +25,13 @@ export const servicePages: ServicePage[] = [
   {
     slug: "website-development",
     name: "Website Development",
-    metaTitle: "Business Website Design & Development Services",
+    metaTitle: "Web Design & Website Development in Kenya",
     metaDescription:
-      "Business websites, landing pages, redesigns and technical SEO from PragDev. Fast, mobile-friendly websites built to win customers. Book a free consultation.",
+      "Custom web design and website development in Kenya: business websites, landing pages, redesigns and technical SEO, built by developers in Nairobi. Free consultation.",
     eyebrow: "Website Design & Development Services",
-    h1: "Business website design and development",
+    h1: "Web design and website development in Kenya",
     answer:
-      "PragDev Softwares designs and builds business websites, landing pages and website redesigns. Every site is fast, mobile-friendly and SEO-ready, helping startups and growing businesses earn trust, attract customers and generate enquiries.",
+      "PragDev Software designs and builds business websites, landing pages and website redesigns. Every site is fast, mobile-friendly and SEO-ready, helping startups and growing businesses earn trust, attract customers and generate enquiries.",
     whatsappMessage:
       "Hi PragDev! I found your website and I'd like to discuss a website for my business.",
     includedHeading: "What does website development with PragDev include?",
@@ -119,7 +119,7 @@ export const servicePages: ServicePage[] = [
     eyebrow: "Mobile App Development • Nairobi, Kenya & Remote",
     h1: "Mobile app developers in Nairobi, Kenya",
     answer:
-      "PragDev Softwares is a mobile app development company in Nairobi, Kenya. We help startups and growing businesses plan, design and build mobile apps that are simple to use, reliable and ready to grow with the business.",
+      "PragDev Software is a mobile app development company in Nairobi, Kenya. We help startups and growing businesses plan, design and build mobile apps that are simple to use, reliable and ready to grow with the business.",
     whatsappMessage:
       "Hi PragDev! I found your website and I'd like to discuss a mobile app for my business.",
     includedHeading: "What does mobile app development with PragDev include?",
@@ -188,7 +188,7 @@ export const servicePages: ServicePage[] = [
     eyebrow: "Web App Development • Nairobi, Kenya & Remote",
     h1: "Custom web app development in Kenya",
     answer:
-      "PragDev Softwares builds secure custom web applications for businesses in Kenya and remotely, including client portals, booking systems, internal dashboards and business tools. A web app runs in the browser, so your team and customers can use it on any device without installing anything.",
+      "PragDev Software builds secure custom web applications for businesses in Kenya and remotely, including client portals, booking systems, internal dashboards and business tools. A web app runs in the browser, so your team and customers can use it on any device without installing anything.",
     whatsappMessage:
       "Hi PragDev! I found your website and I'd like to discuss a custom web application for my business.",
     includedHeading: "What web applications does PragDev build?",

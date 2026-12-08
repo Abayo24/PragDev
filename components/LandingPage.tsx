@@ -15,7 +15,7 @@ const shareImage = {
   url: "/opengraph-image.png",
   width: 1200,
   height: 630,
-  alt: "PragDev Softwares: website and app developers in Nairobi, Kenya",
+  alt: "PragDev Software: website and app developers in Nairobi, Kenya",
 };
 
 export function landingMetadata(page: ServicePage, path: string): Metadata {
@@ -28,7 +28,7 @@ export function landingMetadata(page: ServicePage, path: string): Metadata {
       description: page.metaDescription,
       url: path,
       type: "website",
-      siteName: "PragDev Softwares",
+      siteName: "PragDev Software",
       locale: "en_KE",
       images: [shareImage],
     },

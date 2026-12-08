@@ -106,7 +106,7 @@ export default function About() {
               built around your goals
             </h3>
             <p className="mt-6 font-light leading-[1.8] text-ink-muted">
-              PragDev Softwares is a Nairobi-based website and app development
+              PragDev Software is a Nairobi-based website and app development
               company. We help startups and growing businesses succeed online
               with fast, modern websites, web applications and mobile apps,
               focusing on performance, accessibility, SEO and user experience.

@@ -29,6 +29,7 @@ export default function LocationPageRoute({ params }: Props) {
     { href: "/services/website-development", label: "Website Development" },
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
     { href: "/services/web-app-development", label: "Web App Development" },
+    { href: "/guides", label: "Website and app guides" },
   ];
 
   return <LandingPage page={page} path={`/${page.slug}`} related={related} />;

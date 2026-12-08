@@ -10,6 +10,7 @@ const links = [
   { href: "/#portfolio", label: "Projects" },
   { href: "/#process", label: "Process" },
   { href: "/#testimonials", label: "Testimonials" },
+  { href: "/guides", label: "Guides" },
   { href: "/#contact", label: "Contact" },
 ];
 
@@ -37,7 +38,7 @@ export default function Nav() {
           <Link href="/" className="-ml-3 flex items-center no-underline">
             <Image
               src="/brand/pragdev-horizontal-reversed.svg"
-              alt="PragDev Softwares"
+              alt="PragDev Software"
               width={143}
               height={52}
               priority

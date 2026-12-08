@@ -1,6 +1,6 @@
-# PragDev Softwares — Next.js Website
+# PragDev Software — Next.js Website
 
-A modern, high-converting website for PragDev Softwares built with:
+A modern, high-converting website for PragDev Software built with:
 
 - **Next.js 14** (App Router)
 - **TypeScript**
@@ -98,6 +98,7 @@ pragdev/
 - **Service pages** → `lib/services.ts` (each entry becomes `/services/<slug>`)
 - **Location pages** → `lib/locations.ts` (each entry becomes `/<slug>`; keep their content genuinely different)
 - **Homepage FAQs** → `lib/faqs.ts`
+- **Guides** → `lib/guides.ts` (each entry becomes `/guides/<slug>`; set `updated` when you change one)
 - **After content changes** → update `CONTENT_UPDATED` in `lib/site.ts`
 
 ---

@@ -28,7 +28,7 @@ export default function Hero() {
         </h1>
 
         <p className="mx-auto mt-7 max-w-[600px] text-[1.05rem] font-light leading-[1.7] text-cream/70">
-          PragDev Softwares is a website and app development company in
+          PragDev Software is a website and app development company in
           Nairobi, Kenya. We build fast, SEO-ready websites, web applications
           and mobile apps that help startups and growing businesses win more
           customers.
