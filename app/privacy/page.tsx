@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { GA_ID } from "@/components/GoogleAnalytics";
 import { site } from "@/lib/site";
 
 // Data protection policy, published under regulation 23 of Kenya's Data
 // Protection (General) Regulations, 2021. Source of truth for the wording:
 // company/privacy-notice.md in the PragDev OS repository. Keep them identical.
-const PRIVACY_UPDATED = "1 December 2026";
+const PRIVACY_UPDATED = GA_ID ? "9 December 2026" : "1 December 2026";
 
 export const metadata: Metadata = {
   title: "Privacy and Data Protection Policy",
@@ -156,6 +157,35 @@ export default function PrivacyPage() {
               </li>
             </ul>
           </Section>
+
+          {GA_ID && (
+            <Section title="Website analytics and cookies">
+              <p>
+                This website uses <strong className="font-normal text-cream">Google Analytics</strong> to count visits
+                and see which pages are useful. It sets cookies in your browser and records things like the pages you
+                view, how you reached the site, your device and browser type, and your approximate location (country or
+                city). It does not record your name, email or phone number, and Google Analytics does not store IP
+                addresses.
+              </p>
+              <p>
+                Basis: our <strong className="font-normal text-cream">legitimate interest</strong> in understanding how
+                the website is used so we can improve it. Google processes this data, including outside Kenya, under
+                its data processing terms, and it is kept for no longer than 14 months.
+              </p>
+              <p>
+                To opt out, block cookies in your browser settings or install Google&rsquo;s{" "}
+                <a
+                  href="https://tools.google.com/dlpage/gaoptout"
+                  className="text-lime hover:underline"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Analytics opt-out add-on
+                </a>
+                . The website works the same without them.
+              </p>
+            </Section>
+          )}
 
           <Section title="How we protect it">
             <p>

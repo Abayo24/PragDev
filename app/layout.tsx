@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Caveat, Outfit } from "next/font/google";
 import Footer from "@/components/Footer";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import JsonLd from "@/components/JsonLd";
 import Nav from "@/components/Nav";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -36,6 +37,13 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: { card: "summary_large_image" },
+  // Search Console HTML-tag verification (content="..." value). Keep it in
+  // place: removing it makes Search Console drop the verification.
+  verification: {
+    google:
+      process.env.NEXT_PUBLIC_GSC_VERIFICATION ??
+      "0nMIM81RpEu0bME7cTkSICvLjy6fK4AFJz-XJpVZtsY",
+  },
 };
 
 export default function RootLayout({
@@ -55,6 +63,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <WhatsAppButton />
+        <GoogleAnalytics />
       </body>
     </html>
   );

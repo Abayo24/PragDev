@@ -100,6 +100,9 @@ pragdev/
 - **Homepage FAQs** → `lib/faqs.ts`
 - **Guides** → `lib/guides.ts` (each entry becomes `/guides/<slug>`; set `updated` when you change one)
 - **After content changes** → update `CONTENT_UPDATED` in `lib/site.ts`
+- **Google Analytics** → the ID `G-P9PTFE7ZHT` is in `components/GoogleAnalytics.tsx` and loads only on Vercel production deploys. `NEXT_PUBLIC_GA_ID` overrides it. Without either, no tag loads and the privacy page's analytics section is hidden.
+- **Search Console** → the HTML-tag verification code is in `app/layout.tsx` (`NEXT_PUBLIC_GSC_VERIFICATION` overrides it). Don't remove it, or the property loses verification.
+- Both overrides are read at build time, so redeploy after setting them.
 
 ---
 
